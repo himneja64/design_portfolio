@@ -1,0 +1,101 @@
+header {
+	height: 320px;
+  background-color: #FEF8F2;
+  z-index: 999;
+}
+
+header::after {
+	top: 2%;
+	left: 2%;
+	background-image: url(../img/haru_bum26.png);
+}
+/* 
+header .inner {
+  position: fixed;
+  top: 16%;
+	left: 50%;
+	transform: translateX(-50%);
+  width: 100%;
+  text-align: left;
+} */
+header .inner {
+  position: absolute;
+  top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+  width: 100%;
+  text-align: left;
+}
+
+header .inner .title {
+  display: block;
+  text-align: center;
+  /* background-color: #FEF8F2; */
+}
+
+header .inner .title > li {
+  font-family: "Noto Sans KR", sans-serif;
+	font-style: normal;
+  letter-spacing: -.5px;
+  color: #101010;
+}
+header .inner .title .tools {
+	font-weight: 600;
+  font-size: clamp(22px, 2vw, 28px);
+}
+header .inner .title .desc {
+  font-weight: 400;
+  font-size: clamp(16px, 1.5vw, 22px);	
+	line-height: 1.5;
+}
+
+/* #prj-inner */
+#prj-inner {
+  position: relative;
+  display: block;
+  padding: 0 50px 100px;
+}
+
+/* gif ver */
+#prj-inner ul {
+  display: flex;
+	flex-direction: column;
+  gap: 0;
+	justify-content: center;
+	align-items: center;
+	height: fit-content;
+	box-sizing: border-box;
+}
+#prj-inner ul li img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* video ver */
+#prj-inner #video-ctrl {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+#prj-inner #video-ctrl iframe {
+  width: 100%;
+  height: 100%;
+}
+
+/* shots ver */
+#prj-inner #shots-ctrl {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  /* width: 100%; */
+  aspect-ratio: 9 / 16;
+}
+#prj-inner #shots-ctrl iframe {
+  width: 100%;
+  height: 100%;
+}
+
+/* footer */
+#contact {
+	padding: 50px 0 !important;
+}

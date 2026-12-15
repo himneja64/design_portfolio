@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&family=Noto+Serif+Display:ital,wght@0,100..900;1,100..900&family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+	font-family: "Roboto", sans-serif, "Pretendard Variable", sans-serif ;
+	background-color: #FEF8F2;
+	font-size: 1vw;
+	color: #121212;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	overflow-x: hidden;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+a {
+	text-decoration: none;
+	color: #121212;
+}
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+html {
+	overflow-x: hidden;
+}
+
+/* common */
+.cursor {
+	position: fixed;
+	z-index: 99999;
+	top: -5px;
+	left: -5px;
+	width: 12px;
+	height: 12px;
+	border-radius: 50%;
+	background-color: #D0AA54;
+	will-change: transform;
+	pointer-events: none;
+	mix-blend-mode: difference;
+}
+.cursor.active::after {
+	content: "";
+	position: absolute;
+	z-index: 100;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	width: 35px;
+	height: 35px;
+	border-radius: 50%;
+	background-color: #D0AA54;
+}
+
+/* glass effect */
+.cursor.glass-hover {
+	left: -33px;
+	top: -33px;
+	width: 70px;
+	height: 70px;
+	background-color: rgba(150, 175, 213, 0.35);
+	backdrop-filter: blur(6px);
+	-webkit-backdrop-filter: blur(6px);
+	border: 1px solid rgba(255, 255, 255, 0.4);
+	mix-blend-mode: color-burn;
+}
+
+@media only screen and (max-width: 420px) {
+	.cursor {
+		display: none;
+	}
+}
+
+/* section */
+section > div {
+	box-sizing: border-box;
+	height: 100%;
+}
+section > .content {
+	padding: 0 150px;
+	box-sizing: border-box;
+}
+@media only screen and (max-width: 360px){
+	section > .content {
+		padding: 0;
+	}
+}
+
+/* title */
+.title {
+	padding: 120px 0 ;
+	box-sizing: border-box;
+}
+
+.title h3 {
+	position: relative;
+	font-family: "Noto Serif Display", serif;
+	font-size: clamp(56px, 7vw, 130px);
+	font-weight: 400;
+  font-style: italic;
+  font-variation-settings: "wdth" 100;
+	color: #2F4EA8;
+	width: fit-content;
+	height: 100%;
+	margin: 0 auto;
+	overflow: visible;
+	line-height: 1;
+}
+
+/* topbtn */
+#topbtn {
+	position: fixed;
+	z-index: 10000;
+	right: 2%;
+	bottom: 2%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 50%;
+	font-size: 20px;
+	cursor: pointer;
+}
+@media only screen and (max-width: 800px) {
+	#topbtn {
+		font-size: 4em;
+		right: 4%;
+	}	
+}
+@media only screen and (max-width: 460px) {
+	#topbtn {
+		font-size: 4em;
+		right: 5%;
+	}	
+}
